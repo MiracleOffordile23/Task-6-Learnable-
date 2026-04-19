@@ -28,13 +28,13 @@ if(isVisa) {
 
 ## Explanation
 
-I used regular expressions to check if the card number matches Visa or Mastercard format.
+ I used regular expressions to check if the card number matches Visa or Mastercard format.
 
-* `[0-9]` means any digit
-* `{}` is used to repeat digits
-* `()` is for grouping
-* `?` makes a part optional
-* `.test()` checks if it matches
+. `[0-9]` means any digit
+. `{}` is used to repeat digits
+. `()` is for grouping
+. `?` makes a part optional
+. `.test()` checks if it matches
 
 Visa starts with 4 and can be 13 or 16 digits.
 Mastercard starts with 5 (1–5) and is 16 digits.
